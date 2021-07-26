@@ -1,4 +1,4 @@
-**##CHAT ROOM WEB-APP**
+**CHAT ROOM WEB-APP**
 ***
 # Using:
 * Django framework
